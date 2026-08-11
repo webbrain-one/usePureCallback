@@ -11,7 +11,7 @@ import { useRef } from "react";
  * )
  * @see {@link github.com/artalar/usePureCallback}
  */
-export function usePureCallback<Deps extends any[], Args extends any[], Return>(
+export function usePureCallback<Deps, Args extends any[], Return>(
   deps: Deps,
   fn: (deps: Deps, ...args: Args) => Return
 ): (...args: Args) => Return {
